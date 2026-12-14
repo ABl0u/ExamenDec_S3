@@ -26,4 +26,18 @@ create table distance(
     foreign key (depot_id) references depot(id),
     foreign key (zone_id) references zone(id)
 );
-
+create table tournee(
+    id int auto_increment primary key,
+    datetime debut,
+    datetime fin,
+    carburon int,
+    recette int,
+    moto_id int,
+    livreur_id int,
+    depot_id int,
+    zone_id int,
+    foreign key (moto_id) references moto(id),
+    foreign key (livreur_id) references livreur(id),
+    foreign key (depot_id) references depot(id),
+    foreign key (zone_id) references zone(id)
+);
