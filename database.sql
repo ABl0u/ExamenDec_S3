@@ -28,9 +28,9 @@ create table distance(
 );
 create table tournee(
     id int auto_increment primary key,
-    datetime debut,
-    datetime fin,
-    carburon int,
+    debut datetime,
+    fin datetime,
+    carburant int,
     recette int,
     moto_id int,
     livreur_id int,

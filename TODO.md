@@ -54,16 +54,16 @@
 
 ## 1. Conception de la base de données
 
-| ✔    | Tâche                                                                                              | Qui  | Statut   | Remarque |
-| ---- | -------------------------------------------------------------------------------------------------- | ---- | -------- | -------- |
-| [ x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Iris | fait     |          |
-| [ x] | Modèle conceptuel de données (MCD) dessiné                                                         | Iris | fait     |          |
-| [ x] | Modèle logique de données (MLD) rédigé                                                             | Iris | fait     |          |
-| [ x] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Iris | fait     |          |
-| [ x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Iris | fait     |          |
-| [ ]  | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |      | en cours |          |
-| [ ]  | Table des pannes de moto (date de début, date de fin)                                              |      | À faire  |          |
-| [ ]  | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |      | À faire  |          |
+| ✔    | Tâche                                                                                              | Qui  | Statut  | Remarque |
+| ---- | -------------------------------------------------------------------------------------------------- | ---- | ------- | -------- |
+| [ x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Iris | fait    |          |
+| [ x] | Modèle conceptuel de données (MCD) dessiné                                                         | Iris | fait    |          |
+| [ x] | Modèle logique de données (MLD) rédigé                                                             | Iris | fait    |          |
+| [ x] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Iris | fait    |          |
+| [ x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Iris | fait    |          |
+| [ x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Iris | fait    |          |
+| [ ]  | Table des pannes de moto (date de début, date de fin)                                              |      | À faire |          |
+| [ ]  | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |      | À faire |          |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
