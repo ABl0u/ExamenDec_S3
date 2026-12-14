@@ -13,17 +13,17 @@
 
 ## Identification du groupe
 
-| Champ | Valeur |
-|---|---|
-| Étudiant 1 : nom, prénom | |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Champ                             | Valeur                                |
+| --------------------------------- | ------------------------------------- |
+| Étudiant 1 : nom, prénom          | REEVE Irina Aritina                   |
+| Étudiant 1 : numéro étudiant      | 4961                                  |
+| Étudiant 1 : user Git             | ABl0u                                 |
+| Étudiant 2 : nom, prénom          | Rakotoarisoa Iris                     |
+| Étudiant 2 : numéro étudiant      | 4867                                  |
+| Étudiant 2 : user Git             | irisrakotoarisoa-dot                  |
+| SGBD choisi (MySQL ou PostgreSQL) | MySQL                                 |
+| Lien du dépôt Git                 | https://github.com/ABl0u/ExamenDec_S3 |
+| Date de dernière mise à jour      | 14 dec 2026                           |
 
 ## Avancement global
 
@@ -43,14 +43,14 @@
 
 ## 0. Préparation
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| ✔   | Tâche                                                                      | Qui | Statut  | Remarque |
+| --- | -------------------------------------------------------------------------- | --- | ------- | -------- |
+| [x] | Dépôt Git créé et partagé avec l'enseignant                                |     | À faire |          |
+| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |     | À faire |          |
+| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        |     | À faire |          |
+| [ ] | Connexion à la base configurée et testée                                   |     | À faire |          |
+| [ ] | Répartition des tâches entre les deux membres du binôme                    |     | À faire |          |
+| [ ] | Lecture complète du sujet et liste des questions au besoin                 |     | À faire |          |
 
 ## 1. Conception de la base de données
 
