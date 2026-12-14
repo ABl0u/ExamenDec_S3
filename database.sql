@@ -18,3 +18,12 @@ create table zone(
     nom varchar(50)
 );
 
+create table distance(
+    depot_id int,
+    zone_id int,
+    km int,
+    primary key (depot_id,zone_id),
+    foreign key (depot_id) references depot(id),
+    foreign key (zone_id) references zone(id)
+);
+
